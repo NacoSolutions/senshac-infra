@@ -1,0 +1,14 @@
+name = "senshac-infra"
+include = ["/workspace/common/main"]
+
+packages = [
+  "nx.age",
+  "nx.betterleaks",
+  "nx.curl",
+  "nx.opentofu",
+  "nx.sops",
+  "nx.wrangler",
+]
+
+[hooks]
+on_enter = 'PATH="$PWD/scripts:$PATH"'
