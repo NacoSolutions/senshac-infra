@@ -32,8 +32,8 @@ cross-repository tracker migration changes ownership.
 
 ## Agent Workflow
 
-- Run `sd prime` for Seeds context and `sd ready` to find unblocked work.
-- Run `ml prime` before implementation; use `ml record <domain> --type <type>` for durable project learnings.
+- Run `seeds prime` for Seeds context and `seeds ready` to find unblocked work.
+- Run `mulch prime` before implementation; use `mulch record <domain> --type <type>` for durable project learnings.
 - Keep `.seeds/` and `.mulch/` changes focused and commit them with the work they describe.
 - Before committing, run `bash scripts/check`, then stage named files with `git add <files>` and confirm with `git diff --cached`; run `bash scripts/check` again after the commit.
 
@@ -41,19 +41,19 @@ cross-repository tracker migration changes ownership.
 
 Load `.agents/rules/` for Caveman ultra, direct execution, positive phrasing,
 defense in depth, gentle coding, token economy, and llm-shorthand. Load
-`instruction-specificity.md` when authoring agent guidance. Use the `sd` (Seeds) and `ml` (Mulch) CLIs directly for tracker and
+`instruction-specificity.md` when authoring agent guidance. Use the `seeds` (Seeds) and `mulch` (Mulch) CLIs directly for tracker and
 expertise work. Load role-specific skills for the implementation surface.
 
 ## Agent skills
 
 ### Issue tracker
 
-Issues, specs, and plans are tracked git-natively in Seeds (`sd`, `.seeds/`), analyzed and prioritized across dependency graphs with Terrarium (`tr` / `terrarium`), and paired with Mulch (`ml`, `.mulch/`) for structured expertise, decisions, and outcomes. See `docs/agents/issue-tracker.md`.
+Issues, specs, and plans are tracked git-natively in Seeds (`seeds`, `.seeds/`), analyzed and prioritized across dependency graphs with Terrarium (`terrarium`), and paired with Mulch (`mulch`, `.mulch/`) for structured expertise, decisions, and outcomes. See `docs/agents/issue-tracker.md`.
 
 ### Triage labels
 
-Default five-role triage label vocabulary (`needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`) applied via `sd label` and ranked with `tr triage` / `tr priority`. See `docs/agents/triage-labels.md`.
+Default five-role triage label vocabulary (`needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`) applied via `seeds label` and ranked with `terrarium triage` / `terrarium priority`. See `docs/agents/triage-labels.md`.
 
 ### Domain docs
 
-Single-context layout (`GLOSSARY.md` + `docs/adr/` at the repo root), paired with Mulch (`ml prime` / `ml query` / `ml record`) for structured conventions and decisions. See `docs/agents/domain.md`.
+Single-context layout (`GLOSSARY.md` + `docs/adr/` at the repo root), paired with Mulch (`mulch prime` / `mulch query` / `mulch record`) for structured conventions and decisions. See `docs/agents/domain.md`.
