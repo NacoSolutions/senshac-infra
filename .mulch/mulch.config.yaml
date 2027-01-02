@@ -7,7 +7,7 @@
 
 version: '1'
 domains:
-  platform-cutover: {}
+  - platform-cutover
 governance:
   max_entries: 100
   warn_entries: 150
