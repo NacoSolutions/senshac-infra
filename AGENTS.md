@@ -39,7 +39,6 @@ cross-repository tracker migration changes ownership.
 - Run `ml prime` before implementation; use `ml record <domain> --type <type>` for durable project learnings.
 - Keep `.seeds/` and `.mulch/` changes focused and commit them with the work they describe.
 - Before committing, run `bash scripts/check`, then stage named files with `git add <files>` and confirm with `git diff --cached`; run `bash scripts/check` again after the commit.
-- Exception to push-by-default: Warren-run tasks commit only; Warren publishes the committed branch and opens the pull request (per `.agents/skills/bounded-warren-task/SKILL.md`). Do not push from those runs.
 
 ## Portable rules and CLI skills
 
