@@ -7,8 +7,7 @@ the normal GitHub-to-Pages website deployment path.
 
 ## Agent Guidance
 
-For focused autonomous changes, use [Bounded Warren Task](.agents/skills/bounded-warren-task/SKILL.md).
-Use positive, specific instructions and state the desired outcome. Apply defense
+For focused autonomous changes, use positive, specific instructions and state the desired outcome. Apply defense
 in depth, gentle coding, direct execution, and token economy: inspect the
 smallest relevant surface, preserve adjacent behavior, make the narrow change,
 and run the bounded validation that proves it.
@@ -20,8 +19,6 @@ Use the skill that matches the task before editing:
 | Skill | When to use |
 | --- | --- |
 | [Senshac Agent Principles](.agents/skills/senshac-agent-principles/SKILL.md) | Every focused change; it defines the six portable working principles. |
-| [Warren Operations](.agents/skills/warren-operations/SKILL.md) | Warren configuration, worktrees, Seeds, or agent-operation changes. |
-| [Terrarium Triage](.agents/skills/terrarium-triage/SKILL.md) | Select one owned, unblocked Seed from the canonical Senshac graph. |
 | [Cloudflare Operations](.agents/skills/cloudflare-operations/SKILL.md) | Cloudflare, R2, inventory, or infrastructure-operation work. |
 | [Security Review](.agents/skills/security-review/SKILL.md) | Changes involving credentials, access, secrets, or security-sensitive operations. |
 
@@ -44,9 +41,8 @@ cross-repository tracker migration changes ownership.
 
 Load `.agents/rules/` for Caveman ultra, direct execution, positive phrasing,
 defense in depth, gentle coding, token economy, and llm-shorthand. Load
-`instruction-specificity.md` when authoring agent guidance. Use the local
-`seeds-cli`, `mulch-cli`, and `warren-operations` skills for tracker,
-expertise, and Warren work. Load role-specific skills for the implementation surface.
+`instruction-specificity.md` when authoring agent guidance. Use the `sd` (Seeds) and `ml` (Mulch) CLIs directly for tracker and
+expertise work. Load role-specific skills for the implementation surface.
 
 ## Agent skills
 
