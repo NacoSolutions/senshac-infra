@@ -21,13 +21,9 @@ Use the skill that matches the task before editing:
 | --- | --- |
 | [Senshac Agent Principles](.agents/skills/senshac-agent-principles/SKILL.md) | Every focused change; it defines the six portable working principles. |
 | [Warren Operations](.agents/skills/warren-operations/SKILL.md) | Warren configuration, worktrees, Seeds, or agent-operation changes. |
-| [Git Workflow](.agents/skills/git-workflow/SKILL.md) | Review focused changes, stage named files, and verify clean delivery. |
-| [Terrarium Triage](.agents/skills/terrarium-triage/SKILL.md) | Select one owned, unblocked Seed from the canonical Senshac graph. |
-| [Git Workflow](.agents/skills/git-workflow/SKILL.md) | Review focused changes, stage named files, and verify clean delivery. |
 | [Terrarium Triage](.agents/skills/terrarium-triage/SKILL.md) | Select one owned, unblocked Seed from the canonical Senshac graph. |
 | [Cloudflare Operations](.agents/skills/cloudflare-operations/SKILL.md) | Cloudflare, R2, inventory, or infrastructure-operation work. |
 | [Security Review](.agents/skills/security-review/SKILL.md) | Changes involving credentials, access, secrets, or security-sensitive operations. |
-| [Verification Before Completion](.agents/skills/verification-before-completion/SKILL.md) | Before reporting completion, committing, or handing work to Warren. |
 
 Run ./scripts/check before merging. ./scripts/inventory is read-only and
 prints only resource names, status, and variable types. Never put Cloudflare,
@@ -42,15 +38,16 @@ cross-repository tracker migration changes ownership.
 - Run `sd prime` for Seeds context and `sd ready` to find unblocked work.
 - Run `ml prime` before implementation; use `ml record <domain> --type <type>` for durable project learnings.
 - Keep `.seeds/` and `.mulch/` changes focused and commit them with the work they describe.
+- Before committing, run `bash scripts/check`, then stage named files with `git add <files>` and confirm with `git diff --cached`; run `bash scripts/check` again after the commit.
+- Exception to push-by-default: Warren-run tasks commit only; Warren publishes the committed branch and opens the pull request (per `.agents/skills/bounded-warren-task/SKILL.md`). Do not push from those runs.
 
 ## Portable rules and CLI skills
 
 Load `.agents/rules/` for Caveman ultra, direct execution, positive phrasing,
 defense in depth, gentle coding, token economy, and llm-shorthand. Load
 `instruction-specificity.md` when authoring agent guidance. Use the local
-`seeds-cli`, `mulch-cli`, `warren-operations`, and
-`verification-before-completion` skills for tracker, expertise, Warren, and
-completion work. Load role-specific skills for the implementation surface.
+`seeds-cli`, `mulch-cli`, and `warren-operations` skills for tracker,
+expertise, and Warren work. Load role-specific skills for the implementation surface.
 
 ## Agent skills
 
